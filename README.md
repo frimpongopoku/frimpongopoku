@@ -36,7 +36,7 @@ Docs and first drafts of specs
 **How a project runs:** <code>SPEC.md</code> → <code>architecture</code> → <code>CLAUDE.md</code> → <code>parallel agents</code> → <code>review + ship</code><br>
 **Toolkit:** [Termite](https://termite.site) (my own terminal) · Claude Code · Cursor · Cline · MCP · LLM APIs
 
-<img src="assets/stats.svg" width="100%" alt="4 platforms, 9 languages, 127 public repos, shipping since 2017">
+<img src="assets/stats.svg" width="100%" alt="4 platforms, 9 languages, 128 public repos, shipping since 2017">
 
 ## Selected work
 
